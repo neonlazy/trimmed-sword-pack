@@ -7,3 +7,8 @@ Textures: **KSPACK / Sword Armor Trims** by [nugrevan](https://modrinth.com/user
 
 Direct download (used by the plugin):
 `https://raw.githubusercontent.com/neonlazy/trimmed-sword-pack/main/TrimmedSword-pack.zip`
+
+## Sword Upgraders pack
+
+`TrimmedSword-upgraders.zip`: textures for the Trimmed Sword upgraders (Stone, Iron, Gold, Diamond, Netherite),
+made for the Trimmed Sword SMP. Item models `trimmedsword:<tier>_sword_upgrader`.
