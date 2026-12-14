@@ -10,5 +10,5 @@ Direct download (used by the plugin):
 
 ## Sword Upgraders pack
 
-`TrimmedSword-upgraders.zip`: textures for the Trimmed Sword upgraders (Stone, Iron, Gold, Diamond, Netherite),
+`TrimmedSword-upgraders.zip`: textures for the Trimmed Sword upgraders (Stone, Iron, Gold, Diamond, Netherite, Copper),
 made for the Trimmed Sword SMP. Item models `trimmedsword:<tier>_sword_upgrader`.
