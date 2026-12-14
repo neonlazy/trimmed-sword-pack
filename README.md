@@ -17,4 +17,4 @@ made for the Trimmed Sword SMP. Item models `trimmedsword:<tier>_sword_upgrader`
 ## Dragon Trimmed Sword
 
 `trimmedsword:dragon_sword` (item model on a netherite sword): custom texture plus the 18 sword trims of KSPACK,
-adapted to its shape (`kspack:trims/items/dragon_sword_<pattern>_trim`).
+using the same trim overlays as the vanilla swords (same silhouette).
