@@ -13,3 +13,8 @@ Direct download (used by the plugin):
 The upgrader textures are included in `TrimmedSword-pack.zip` (namespace `trimmedsword`).
 `TrimmedSword-upgraders.zip` (standalone copy, only used with other pack sources): textures for the Trimmed Sword upgraders (Stone, Iron, Gold, Diamond, Netherite, Copper),
 made for the Trimmed Sword SMP. Item models `trimmedsword:<tier>_sword_upgrader`.
+
+## Dragon Trimmed Sword
+
+`trimmedsword:dragon_sword` (item model on a netherite sword): custom texture plus the 18 sword trims of KSPACK,
+adapted to its shape (`kspack:trims/items/dragon_sword_<pattern>_trim`).
